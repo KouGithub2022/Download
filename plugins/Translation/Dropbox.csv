@@ -1,0 +1,47 @@
+Plugin,Menu,Section,Type,English,Japanese
+Dropbox,,,@Window,Dropbox,Dropbox
+Dropbox,,,, by kawaii,制作：kawaii
+Dropbox,,,, by Puni.sh,制作：Puni.sh
+Dropbox,,,,+##plus##itemquantityGil,＋##plus##itemquantityGil
+Dropbox,,,,-##minus##itemquantityGil,－##minus##itemquantityGil
+Dropbox,,,,Accept trades only from whitelisted characters,ホワイトリスト登録されたキャラクターからのみ取引を受け付ける
+Dropbox,,,,Add target,ターゲットを追加
+Dropbox,,,,All,すべて
+Dropbox,,,,Auto-clear focus target when finished trade,取引完了後にフォーカスターゲットを自動解除
+Dropbox,,,,"Auto-confirm on incoming gil offering, >=",ギルの受け取り申請を自動確定、以上
+Dropbox,,,,Auto-confirm once 5 item slots are filled,アイテムスロットが5枠埋まったら自動確定
+Dropbox,,,,Character,キャラクター
+Dropbox,,,,Clear,クリア
+Dropbox,,,,Copy all,すべてコピー
+Dropbox,,,,Crystals,クリスタル
+Dropbox,,,,Debug,デバッグ
+Dropbox,,,,"Delay before accepting, s",受諾までの遅延（秒）
+Dropbox,,,,"Delay between trades, frames",取引間隔（フレーム）
+Dropbox,,,,Do not confirm outgoing trades,送信する取引を確定しない
+Dropbox,,,,Dropbox (dev plugin),Dropbox（開発プラグイン）
+Dropbox,,,,Dropbox (無効化済み),Dropbox（無効化済み）
+Dropbox,,,,Enable auto-accept trades,取引の自動受諾を有効化
+Dropbox,,,,Focus target your trade partner to begin trading.,取引相手をフォーカスターゲットして取引を開始します。
+Dropbox,,,,Gil,ギル
+Dropbox,,,,Import from Game Files,ゲームファイルから読み込む
+Dropbox,,,,Item Trade Queue,アイテム取引キュー
+Dropbox,,,,Items,アイテム
+Dropbox,,,,Log,ログ
+Dropbox,,,,Main,メイン
+Dropbox,,,,Maxgil,最大ギル
+Dropbox,,,,Name,名前
+Dropbox,,,,Not operational,動作不可
+Dropbox,,,,Open,開く
+Dropbox,,,,Open this plugin's settings,このプラグインの設定を開く
+Dropbox,,,,Quantity,数量
+Dropbox,,,,Save enabled state through game restarts,ゲーム再起動後も有効状態を保存
+Dropbox,,,,Select items to trade:,取引するアイテムを選択：
+Dropbox,,,,Set 6,6個セット
+Dropbox,,,,Show only selected,選択項目のみ表示
+Dropbox,,,,Silent operation,サイレント動作
+Dropbox,,,,Tasks,タスク
+Dropbox,,,,"Trade open command throttle, ms",取引開始コマンドの間隔（ms）
+Dropbox,,,,Tradeable gear,取引可能な装備
+Dropbox,,,,Whitelist,ホワイトリスト
+Dropbox,,,,あなた専用の自動販売機。,あなた専用の自動販売機。
+Dropbox,,,,##-##LogFilter,##-##LogFilter
